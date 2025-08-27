@@ -1,0 +1,12 @@
+nav {
+  float: right;
+  display: block;
+  padding: 10px;
+  background-color: aqua;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}

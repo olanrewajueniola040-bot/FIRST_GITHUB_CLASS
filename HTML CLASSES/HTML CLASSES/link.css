@@ -1,0 +1,14 @@
+.nav-item {
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: aqua;
+    color: blueviolet;
+    padding: 0 4px;
+}
+
+nav {
+    background-color: aquamarine;
+    padding: 10px;
+}

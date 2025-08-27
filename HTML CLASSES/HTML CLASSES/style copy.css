@@ -1,0 +1,38 @@
+.nav-item {
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding: 0 4px;
+}
+
+nav {
+    background-color: green;
+    padding: 10px;
+}
+
+#nav-container {
+    display: flex;
+}
+
+#bgImg {
+    background: url("./Images/klp.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 350px;
+    position: relative;
+}
+
+#bgText {
+    position: absolute;
+    top: 0;
+    margin: 200px;
+    background-color: rgba(234, 238, 242, 0.225);
+    background: rgba(255, 255, 255,0.362);
+    width: 700px;
+    padding: 10px 30px;
+
+}

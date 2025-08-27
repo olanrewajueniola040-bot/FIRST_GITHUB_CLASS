@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+li {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    padding: 0 1px;
+    color: white;
+}
+
+ul {
+    display: flex;
+}
+
+nav {
+    background-color: green;
+    padding: 10px;
+}

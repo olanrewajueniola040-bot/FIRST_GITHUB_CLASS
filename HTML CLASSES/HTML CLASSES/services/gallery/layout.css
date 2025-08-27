@@ -1,0 +1,58 @@
+#first {
+  background-color: orangered;
+  padding: 20px;
+  color: aqua;
+  font-size: 50px;
+  width: 200px;
+  height: 200px;
+  float: left;
+  width: 20%;
+}
+
+#second {
+  background-color: burlywood;
+  padding: 20px;
+  color: white;
+  font-size: 50px;
+  width: 200px;
+  height: 200px;
+  float: left;
+  width: 20%;
+}
+
+#third {
+  background-color: goldenrod;
+  padding: 20px;
+  color: palevioletred;
+  font-size: 50px;
+  width: 200px;
+  height: 200px;
+  float: left;
+  width: 20%;
+}
+
+#fourth {
+  background-color: rebeccapurple;
+  padding: 20px;
+  color: white;
+  font-size: 50px;
+  width: 200px;
+  height: 200px;
+  clear: both;
+}
+
+.card {
+  float: left;
+  width: 25%;
+  margin: 20px;
+}
+
+#cards {
+  margin: 0 20px;
+}
+
+#content {
+  clear: both;
+  display: flex;
+  justify-content: space-evenly;
+}

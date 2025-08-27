@@ -1,0 +1,14 @@
+ .project {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: minmax(250px, auto);
+  grid-gap: 0.9rem;
+}
+
+#nav-link {
+background-color: white;
+float: left;
+
+}
+
+#btn-secondary
